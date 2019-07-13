@@ -1,4 +1,4 @@
-# TouchUp Guide for Dummies
+![](https://i.imgur.com/0I22LaP.png)
 
 For the dummies who begged for it. /s
 
@@ -16,13 +16,13 @@ Click Enable, this will enable the **Developer API** service.
 
 ## Figure out the commands! 
 
-### Easy option
+### Dumbest option
 
 Once the Developer API is enabled and running, click **commands.bat**
 
 This will generate a file called **commands.txt**
 
-### Normal option
+### Smart option
 
 Alternatively, to figure out which category belongs to a command, you can go to http://localhost:8911/api/commands to see a list of commands with their corresponding categories. 
 

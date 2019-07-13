@@ -1,4 +1,4 @@
-# TouchUp Tutorial for Dummies
+# TouchUp Guide for Dummies
 
 For the dummies who begged for it. /s
 
